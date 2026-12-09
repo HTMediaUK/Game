@@ -185,7 +185,6 @@ const CHARS = [
   { id: "mark",  name: "MARK",  role: "Creative Director",                 colour: "#9dbc3e", speed: 4, jump: 2 },
   { id: "beth",  name: "BETH",  role: "Operations & Creative Coordinator", colour: "#b85895", speed: 3, jump: 3 },
   { id: "sam",   name: "SAM",   role: "Editor",                            colour: "#138aa8", speed: 1, jump: 5 },
-  { id: "jonas", name: "JONAS", role: "Creative Producer",                 colour: "#e1a22e", speed: 3, jump: 3 },
 ];
 let sel = 0;                      // which runner is chosen
 const speedMul = () => 1 + (who().speed - 3) * 0.06;   // 0.88 to 1.12
@@ -904,7 +903,8 @@ function drawTitleUI() {
 
   // the wheel
   const cx = 228, cy = 88, R = 68;
-  const diff = ((sel * 60 - ringShown) % 360 + 540) % 360 - 180;   // shortest way round
+  const step = 360 / CHARS.length;                       // one slot per runner round the wheel
+  const diff = ((sel * step - ringShown) % 360 + 540) % 360 - 180;   // shortest way round
   ringShown += diff * 0.18;
   ctx.beginPath(); ctx.arc(cx, cy, R + 4, 0, Math.PI * 2);
   ctx.fillStyle = "rgba(14,12,20,0.35)"; ctx.fill();      // soft shadow under the wheel
@@ -915,7 +915,7 @@ function drawTitleUI() {
   ctx.drawImage(idleFrame(c.id, 0), cx - 32, cy - 30, 64, 64);
   facePos = [];
   CHARS.forEach((p, i) => {
-    const a = (-90 + i * 60 - ringShown) * Math.PI / 180;
+    const a = (-90 + i * step - ringShown) * Math.PI / 180;
     const fx = Math.round(cx + R * 0.9 * Math.cos(a));
     const fy = Math.round(cy + R * 0.9 * Math.sin(a) + Math.sin(t / 18 + i * 1.7) * 1.5);   // each face bobs, out of step
     const chosen = i === sel;

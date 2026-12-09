@@ -103,31 +103,6 @@ SAM_HEAD = {
     14: (14, "ssss"),
 }
 
-# ---------------------------------------------------------------- Jonas
-JONAS_HEAD = {
-    0:  (12, "zy.yz.zy"),           # spiky top
-    1:  (11, "yzyyzyyzyy"),
-    2:  (10, "yyyyyyyyyyyx"),
-    3:  (10, "yyyyyyyyyyyx"),
-    4:  (9,  "xyyyyyyyyyyyyx"),
-    5:  (9,  "xyKKKKKKKKKKyx"),     # short sides
-    6:  (9,  "xKKKxxKKKxxKKx"),     # brows
-    7:  (9,  "kKKKOOKKKOOKKk"),     # round glasses
-    8:  (9,  "kOOOLKOOOLKOOk"),     # lenses with a glint, arms back to the ears
-    9:  (9,  "skKOKoOKOKoOKs"),     # eyes inside the lenses
-    10: (9,  "kKKKOOKsKOOKKh"),     # earring
-    11: (10, "kkKKKKmmmKKk"),
-    12: (11, "skkkkkkkkkk"),        # clean-shaven chin
-    13: (12, "sskkkkkks"),
-    14: (14, "ssss"),
-}
-JONAS_TORSO = {
-    15: (10, "eeeeaaaaEEEE"),       # open rust corduroy shirt over a black tee
-    16: (10, "eEeeaaaaeEEE"),
-    **{y: (11, "eEeaaaaEeX") for y in range(17, 23)},
-    23: (11, "XXXaaaaXXX"),
-}
-
 # ---------------------------------------------------------------- Mark
 MARK_HEAD = {
     0:  (12, "zzzyyy"),
@@ -217,9 +192,6 @@ CHARACTERS = {
     "sam":   {"name": "Sam", "role": "Editor", "head": SAM_HEAD,
               "palette": {"x": "#3e2416", "y": "#5e3a24", "z": "#8a5a38",
                           "B": "#7a4e34", "V": "#5a3624", **SKIN_ARMS}},
-    "jonas": {"name": "Jonas", "role": "Creative Producer", "head": JONAS_HEAD, "torso": JONAS_TORSO,
-              "palette": {"x": "#241914", "y": "#3e2c24", "z": "#6a4c3c",
-                          "c": "#cf6e3a", "b": "#a8521f", "j": "#2a2a32", "J": "#3c3c48", **SKIN_ARMS}},
 }
 
 

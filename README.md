@@ -62,7 +62,7 @@ Pick a runner with the arrow keys, then the game is played with the **spacebar**
 
 ## The runners
 
-Dan (Managing Director) is the default. Use the left and right arrows on the title screen to play as Dave (Production Director), Mark (Creative Director), Beth (Operations & Creative Coordinator), Sam (Editor) or Jonas (Creative Producer) instead. After each run it goes back to Dan. Everyone runs, jumps and wears the cape the same way. The artwork is in `sprites/characters/`, drawn by `sprites/src/characters.py`.
+Dan (Managing Director) is the default. Use the left and right arrows on the title screen to play as Dave (Production Director), Mark (Creative Director), Beth (Operations & Creative Coordinator) or Sam (Editor) instead. After each run it goes back to Dan. Everyone runs, jumps and wears the cape the same way. The artwork is in `sprites/characters/`, drawn by `sprites/src/characters.py`.
 
 ## Getting harder
 
@@ -83,7 +83,7 @@ The background moves gently (the near hills at under a fifth of the ground's spe
 ## HT colours
 
 - The HT logo sits in the title panel, drawn smoothly rather than as pixels, and the select screen is a big HT ring with the team's faces round it.
-- Each runner has their own colour from the logo ring: Dan orange, Dave mint, Mark lime, Beth magenta, Sam teal, Jonas mustard. It's used for their glow and label on the select screen, the game over card, and their name on the high scores.
+- Each runner has their own colour from the logo ring: Dan orange, Dave mint, Mark lime, Beth magenta, Sam teal. It's used for their glow and label on the select screen, the game over card, and their name on the high scores.
 - Panels have a border made of the logo's colour segments.
 - The pie power timer is a mini HT ring whose segments switch off as the power runs out.
 
@@ -110,7 +110,6 @@ Each runner has two made-up game stats out of 5, shown as bars on the intro scre
 | Mark | 4 | 2 |
 | Beth | 3 | 3 |
 | Sam | 1 | 5 |
-| Jonas | 3 | 3 |
 
 ## Stepping on obstacles
 

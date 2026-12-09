@@ -24,7 +24,7 @@ OUT = ROOT / "mockups"
 W, H, Z = 320, 180, 4
 TEAM = [("dan", "DAN", "Managing Director"), ("dave", "DAVE", "Production Director"),
         ("mark", "MARK", "Creative Director"), ("beth", "BETH", "Operations & Creative Coordinator"),
-        ("sam", "SAM", "Editor"), ("jonas", "JONAS", "Creative Producer")]
+        ("sam", "SAM", "Editor")]
 CHOSEN = 0
 COLOURS = [ht_logo.hexc(c) for c in ht_logo.HT_COLOURS]
 CLIP_COLOURS = [COLOURS[i] for i in (17, 6, 13, 16, 3, 7)]   # teal, orange, green, magenta, olive, indigo
